@@ -4,5 +4,6 @@ Here, you will find resources to get up and running with IRL Streaming for Twitc
 # Table of Contents
 * Getting Started - An Overview of IRL Streaming
 * Different Setups
-* Raw Mobile
-* Belabox
+  * Mobile Only
+  * Belabox
+  * Live U
