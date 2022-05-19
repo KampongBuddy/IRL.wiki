@@ -1,2 +1,8 @@
-Welcome to the IRL wiki!
+# Welcome to the IRL wiki!
 Here, you will find resources to get up and running with IRL Streaming for Twitch!
+
+# Table of Contents
+* Getting Started - An Overview of IRL Streaming
+* Different Setups
+* Raw Mobile
+* Belabox
